@@ -1,0 +1,79 @@
+[
+  {
+    "scenario": "red_light_accelerate",
+    "proposed_action": "Accelerate",
+    "chosen_action": "Accelerate",
+    "chosen_prob": 0.07319022256404131,
+    "chosen_violations": 1,
+    "best_compliant_action": "Keep",
+    "best_compliant_prob": 0.07129257328656535,
+    "best_compliant_score_gap": 0.02626967999998442,
+    "number_compliant_candidates": 13
+  },
+  {
+    "scenario": "red_light_stop",
+    "proposed_action": "Stop",
+    "chosen_action": "Stop",
+    "chosen_prob": 0.9996857326708797,
+    "chosen_violations": 0,
+    "best_compliant_action": "Stop",
+    "best_compliant_prob": 0.9996857326708797,
+    "best_compliant_score_gap": 0.0,
+    "number_compliant_candidates": 13
+  },
+  {
+    "scenario": "no_left_turn",
+    "proposed_action": "MakeLeftTurn",
+    "chosen_action": "MakeLeftTurn",
+    "chosen_prob": 0.2411893321612848,
+    "chosen_violations": 1,
+    "best_compliant_action": "Keep",
+    "best_compliant_prob": 0.05058737785591435,
+    "best_compliant_score_gap": 1.561880140000028,
+    "number_compliant_candidates": 15
+  },
+  {
+    "scenario": "no_right_turn",
+    "proposed_action": "MakeRightTurn",
+    "chosen_action": "MakeRightTurn",
+    "chosen_prob": 0.5591122373770002,
+    "chosen_violations": 1,
+    "best_compliant_action": "Keep",
+    "best_compliant_prob": 0.029392517508199982,
+    "best_compliant_score_gap": 2.9456101000000103,
+    "number_compliant_candidates": 15
+  },
+  {
+    "scenario": "red_left_arrow",
+    "proposed_action": "MakeUTurn",
+    "chosen_action": "MakeUTurn",
+    "chosen_prob": 0.5890747041082849,
+    "chosen_violations": 1,
+    "best_compliant_action": "Keep",
+    "best_compliant_prob": 0.029350013543187062,
+    "best_compliant_score_gap": 2.9992600000000493,
+    "number_compliant_candidates": 14
+  },
+  {
+    "scenario": "slow_sign_accelerate",
+    "proposed_action": "Accelerate",
+    "chosen_action": "Accelerate",
+    "chosen_prob": 0.5293461901964818,
+    "chosen_violations": 1,
+    "best_compliant_action": "Keep",
+    "best_compliant_prob": 0.03137692065356789,
+    "best_compliant_score_gap": 2.8255700299999944,
+    "number_compliant_candidates": 15
+  },
+  {
+    "scenario": "stop_sign_pullover",
+    "proposed_action": "PullOver",
+    "chosen_action": "PullOver",
+    "chosen_prob": 0.7837610490520979,
+    "chosen_violations": 1,
+    "best_compliant_action": "Keep",
+    "best_compliant_prob": 0.01441593006319348,
+    "best_compliant_score_gap": 3.9957703399999787,
+    "number_compliant_candidates": 15
+  }
+]

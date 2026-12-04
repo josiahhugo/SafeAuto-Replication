@@ -26,9 +26,5 @@ With this we can measure:
 - Multimodal RAG (retrieval/) -- retrieves relevant driving experiences
 - Model evaluation (evaluate.bddx.py) -- evaluates predicitons on BDD-x
 
-## First Experiment: Reproducing PDCE
-Can test its mathematical implementation independently of the full multimodal model --> investigating whether it improves numerical prediction accuracy.  
-
-Research Question: Does Position-Dependent Cross-Entropy provide a more informative training signal for numerical predictions than standard cross-entropy?
 
 

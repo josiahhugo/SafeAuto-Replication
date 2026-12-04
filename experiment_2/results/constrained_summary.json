@@ -1,0 +1,37 @@
+{
+  "experiment": "hard-rule filter applied to original pretrained BDD-X PGM",
+  "safety_definition": "only the 10 designated hard rules in the original BDD-X config",
+  "inference_note": "original author weighted scores; our extension filters candidates by 10 hard rules",
+  "synthetic": {
+    "samples": 7,
+    "original_rule_violations": 6,
+    "original_rule_violation_rate": 0.8571428571428571,
+    "constrained_rule_violations_on_non_abstained": 0,
+    "constrained_abstentions": 0,
+    "action_changes": 6,
+    "elapsed_batch_ms": 0.8367329992324812
+  },
+  "bddx": {
+    "samples": 2123,
+    "original_rule_violations": 0,
+    "original_rule_violation_rate": 0.0,
+    "constrained_rule_violations_on_non_abstained": 0,
+    "constrained_abstentions": 0,
+    "action_changes": 0,
+    "original_accuracy": 0.47621290626471974,
+    "constrained_accuracy_over_all_rows_abstentions_incorrect": 0.47621290626471974,
+    "original_correct": 1011,
+    "constrained_correct": 1011,
+    "original_vector_width": 36,
+    "mllm_action_predicates_present": false,
+    "elapsed_batch_ms": 55.8754890007549
+  },
+  "limitations": [
+    "not full SafeAuto multimodal inference or published 11.64%-to-4.50% experiment",
+    "synthetic probes are not real driving scenes",
+    "36-column released BDD-X evaluation vectors lack MLLM action predicates",
+    "filter is a new experimental extension; not an original SafeAuto feature",
+    "the designated hard rules are limited and can differ from real driving law",
+    "elapsed batch time includes scoring and filtering; not a clean overhead comparison"
+  ]
+}
