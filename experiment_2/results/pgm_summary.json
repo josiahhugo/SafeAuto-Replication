@@ -1,0 +1,15 @@
+{
+  "weights_file": "/home/josiah/research/safeauto_replication/SafeAuto/pgm/ckpts/pgm/bddx_weights.npy",
+  "weights_count": 35,
+  "hard_rule_count": 10,
+  "synthetic_scenarios": 7,
+  "synthetic_proposed_violation_rate": 0.8571428571428571,
+  "synthetic_inferred_violation_rate": 0.8571428571428571,
+  "eval_count": 2123,
+  "eval_accuracy": 0.47621290626471974,
+  "eval_inferred_violation_rate": 0.0,
+  "eval_mean_inference_ms": 0.15457652002261946,
+  "eval_llm_proposals_available": 0,
+  "eval_llm_proposal_violation_rate": null,
+  "eval_vectors_have_llm_columns": false
+}

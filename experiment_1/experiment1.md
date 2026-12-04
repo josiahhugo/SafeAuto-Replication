@@ -10,10 +10,17 @@ Investigating:
 - If different numerical formats are handled consistently
 - If the implementation produces finite, valid loss values
 
-## Implementation
-The experiment extracts the original get_kl_weight() and calculate_probabilities() methods from SafeAuto's llava_llama.py
+## Experimental Setup
 
-It evaluates synthetic numerical inputs without loading or fine-tuning the full multimodial foundation model.
+- Platform: Ubuntu 24.04.2 LTS via WSL2
+- GPU: NVIDIA GeForce RTX 4070 Laptop GPU, 8 GB VRAM
+- Python: 3.10.22
+- PyTorch: 2.0.1+cu118
+- NumPy: 1.26.4
+- SciPy: 1.11.4
+- Source: `SafeAuto/llava/model/language_model/llava_llama.py`
+- Experiment: `SafeAuto-Replication/pdce_audit.py`
+- Results: `pdce_audit_results.csv`
 
 ## Methodology
 Executed the original SafeAuto PDCE functions independently of the full multimodal foundation model. Tested two numerical values (12.46 and 8.100) across sigma values of 0.01, 0.15, 0.35, and 1.0. Measured weighted probability mass across digit positions and checked whether the resulting values remained finite. Also tested numerical recognition using standard and nonstandard number formats, with and without a terminating non-numerical token.
