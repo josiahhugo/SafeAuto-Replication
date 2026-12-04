@@ -4,10 +4,10 @@ Using the same datasets, hyperparameters, and experimental setup, evaluate how r
 
 OG Repo: https://github.com/AI-secure/SafeAuto
 
-# Motivation
+## Motivation
 Selected this paper as it aligns with my academic interests and long term career goals in AI, cybersecurity, and the security cyber-physical systems.
 
-# Roadmap
+## Roadmap
 | Experiment | Goal                               | 
 | ---------- | ---------------------------------- | 
 | PDCE       | Evaluate numerical prediction loss | 
@@ -20,13 +20,13 @@ With this we can measure:
 - False corrections of originally valid actions
 - Processing overhead introduced by verification
 
-# OG Repo Notes
+## OG Repo Notes
 - PDCE loss (llava/model/language_model/llava_llama.py)-- improves numerical prediction 
 - Safety verification (pgm/) -- evaluate actions against traffic rules
 - Multimodal RAG (retrieval/) -- retrieves relevant driving experiences
 - Model evaluation (evaluate.bddx.py) -- evaluates predicitons on BDD-x
 
-# First Experiment: Reproducing PDCE
+## First Experiment: Reproducing PDCE
 Can test its mathematical implementation independently of the full multimodal model --> investigating whether it improves numerical prediction accuracy.  
 
 Research Question: Does Position-Dependent Cross-Entropy provide a more informative training signal for numerical predictions than standard cross-entropy?
